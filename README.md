@@ -491,11 +491,11 @@ Options:
 If you find this work useful, please consider citing:
 
 ```bibtex
-@inproceedings{jiang2026freeocc,
-  title     = {FreeOcc: Training-Free Embodied Open-Vocabulary Occupancy Prediction},
-  author    = {Jiang, Zeyu and Zhou, Changqing and Zuo, Xingxing and Chen, Changhao},
-  booktitle = {Robotics: Science and Systems (RSS)},
-  year      = {2026}
+@article{jiang2026freeocc,
+  title={FreeOcc: Training-Free Embodied Open-Vocabulary Occupancy Prediction},
+  author={Jiang, Zeyu and Zhou, Changqing and Zuo, Xingxing and Chen, Changhao},
+  journal={arXiv preprint arXiv:2604.28115},
+  year={2026}
 }
 ```
 
