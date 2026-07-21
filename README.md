@@ -21,7 +21,7 @@
 <p align="center"><strong>
     <a href="https://the-masses.github.io/freeocc-web/">Project Site</a> |
     <a href="https://arxiv.org/abs/2604.28115">Arxiv</a> |
-    Paper |
+    <a href="https://roboticsconference.org/program/papers/166/">Paper</a> |
     <a href="https://huggingface.co/datasets/the-masses/ReplicaOcc">Benchmark</a>
 </strong></p>
 
@@ -489,6 +489,17 @@ Options:
 ## Citation
 
 If you find this work useful, please consider citing:
+
+```bibtex
+@inproceedings{jiang2026freeocc,
+  title     = {FreeOcc: Training-Free Embodied Open-Vocabulary Occupancy Prediction},
+  author    = {Jiang, Zeyu and Zhou, Changqing and Zuo, Xingxing and Chen, Changhao},
+  booktitle = {Robotics: Science and Systems (RSS)},
+  year      = {2026}
+}
+```
+
+,or Arxiv version:
 
 ```bibtex
 @article{jiang2026freeocc,
