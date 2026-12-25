@@ -21,7 +21,7 @@
 <p align="center"><strong>
     <a href="https://the-masses.github.io/freeocc-web/">Project Site</a> |
     <a href="https://arxiv.org/abs/2604.28115">Arxiv</a> |
-    <a href="https://roboticsconference.org/program/papers/166/">Paper</a> |
+    <a href="https://roboticsconference.org/2026/program/papers/166/">Paper</a> |
     <a href="https://huggingface.co/datasets/the-masses/ReplicaOcc">Benchmark</a>
 </strong></p>
 
